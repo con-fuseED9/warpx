@@ -1,4 +1,4 @@
 This project is for studying FRCs turbulence
 We will add delta-f capabilities to WARPX first
 Next we will modify hybrid scheme with kinetic electrons
-Detla F=F-F0 where F0 is a known particle distribution
+Detla F=F-F0 where F0 is a analitical particle distribution
